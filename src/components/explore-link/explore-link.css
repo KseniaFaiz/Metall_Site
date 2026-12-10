@@ -1,0 +1,47 @@
+/* Explore link component */
+.explore-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0;
+}
+
+.explore-link--light {
+  color: var(--ink-light);
+}
+
+.explore-link--dark {
+  color: var(--ink-dark);
+}
+
+.explore-disc {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--accent);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink-light);
+  flex-shrink: 0;
+}
+
+.explore-disc svg {
+  width: 14px;
+  height: 14px;
+  transition: transform 160ms var(--ease-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .explore-link:hover .explore-disc svg {
+    transform: translateX(3px);
+  }
+}
+
+.explore-link:active {
+  transform: scale(0.97);
+}

@@ -1,0 +1,163 @@
+.footer-section {
+  padding-top: 150px;
+  padding-bottom: 30px;
+  color: var(--ink-light);
+}
+
+.footer-heading {
+  font-family: var(--font-sans);
+  font-size: 20px;
+  font-weight: 400;
+  letter-spacing: -0.7px;
+  color: var(--ink-light);
+  margin-bottom: 25px;
+}
+
+.newsletter-form {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+}
+
+.newsletter-input {
+  height: 44px;
+  background: var(--surface-field);
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  border-radius: 35px;
+  padding: 0 20px;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--ink-light);
+  outline: none;
+  transition: border-color 150ms ease;
+}
+
+.newsletter-input::placeholder {
+  color: var(--ink-light);
+  opacity: 0.75;
+}
+
+.newsletter-input:focus {
+  border-color: var(--ink-light);
+}
+
+.newsletter-input--name {
+  flex: 0 0 22%;
+}
+
+.newsletter-input--contact {
+  flex: 0 0 26%;
+}
+
+.newsletter-input--message {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.newsletter-btn {
+  height: 44px;
+  padding: 0 28px;
+  border-radius: 35px;
+  background: var(--surface-btn);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--ink-light);
+  flex-shrink: 0;
+  transition: background-color var(--t-hover) ease, color var(--t-hover) ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .newsletter-btn:hover {
+    background: var(--ink-light);
+    color: var(--ground-black);
+  }
+}
+
+.newsletter-btn:active {
+  transform: scale(0.97);
+}
+
+.form-status {
+  margin-top: 15px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  text-transform: uppercase;
+  color: var(--accent);
+  min-height: 16px;
+}
+
+.newsletter-terms {
+  margin-top: 12px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  line-height: 14px;
+  font-weight: 400;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.newsletter-terms a {
+  text-decoration: underline;
+  color: var(--ink-muted);
+}
+
+.footer-bottom {
+  margin-top: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 400;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.footer-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.footer-links a {
+  transition: color 150ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .footer-links a:hover {
+    color: var(--ink-light);
+  }
+}
+
+@media (max-width: 700px) {
+  .footer-section {
+    padding-top: 100px;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .newsletter-input--name,
+  .newsletter-input--contact,
+  .newsletter-input--message {
+    flex: 1 1 auto;
+  }
+
+  .footer-bottom {
+    margin-top: 80px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+}

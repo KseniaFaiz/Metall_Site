@@ -1,0 +1,91 @@
+:root {
+  --ground-white: #ffffff;
+  --ground-black: #000000;
+  --ink-dark: #080808;
+  --ink-light: #ffffff;
+  --ink-muted: #999999;
+  --accent: #fd6138;
+  --surface-pill: rgba(255, 255, 255, 0.6);
+  --surface-btn: rgba(255, 255, 255, 0.31);
+  --surface-field: #171717;
+  --well-capsule: #171717;
+  --well-circle: #252525;
+  --well-rover: #e7e7e7;
+  --well-lander: #292929;
+  --well-portrait: #e6e6e6;
+  --well-team: #e4e4e4;
+
+  --font-sans: 'Arimo', sans-serif;
+  --font-mono: 'Roboto Mono', monospace;
+  --font-display: 'Michroma', 'Arimo', sans-serif;
+
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --t-hover: 180ms;
+  --t-reveal: 700ms;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--ground-black);
+  color: var(--ink-dark);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-mono);
+  font-weight: 400;
+  background: var(--ground-black);
+  overflow-x: clip;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  border-radius: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* Starfield / industrial dust background utility */
+.starfield {
+  background-color: var(--ground-black);
+  background-image:
+    radial-gradient(1px 1px at 7% 14%, #dddddd 100%, transparent 0),
+    radial-gradient(1px 1px at 18% 42%, #bbbbbb 100%, transparent 0),
+    radial-gradient(1.5px 1.5px at 29% 78%, #dddddd 100%, transparent 0),
+    radial-gradient(1px 1px at 41% 23%, #bbbbbb 100%, transparent 0),
+    radial-gradient(1px 1px at 54% 61%, #dddddd 100%, transparent 0),
+    radial-gradient(1.5px 1.5px at 66% 11%, #bbbbbb 100%, transparent 0),
+    radial-gradient(1px 1px at 78% 48%, #dddddd 100%, transparent 0),
+    radial-gradient(1px 1px at 89% 83%, #bbbbbb 100%, transparent 0),
+    radial-gradient(1px 1px at 12% 88%, #bbbbbb 100%, transparent 0),
+    radial-gradient(1px 1px at 47% 91%, #dddddd 100%, transparent 0),
+    radial-gradient(1.5px 1.5px at 83% 19%, #dddddd 100%, transparent 0),
+    radial-gradient(1px 1px at 94% 37%, #bbbbbb 100%, transparent 0);
+  background-size: 900px 700px;
+}
+
+.container {
+  width: 1104px;
+  max-width: calc(100% - 40px);
+  margin: 0 auto;
+}

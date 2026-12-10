@@ -1,0 +1,69 @@
+.paper-band {
+  background: var(--ground-white);
+  color: var(--ink-dark);
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 400;
+  text-transform: uppercase;
+  color: var(--ink-dark);
+  text-align: center;
+  margin-bottom: 75px;
+}
+
+.chapter-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 90px;
+  align-items: start;
+}
+
+.chapter-heading {
+  font-family: var(--font-sans);
+  font-size: 68px;
+  line-height: 67px;
+  font-weight: 400;
+  letter-spacing: -3px;
+  color: var(--ink-dark);
+}
+
+.chapter-heading .line-clip {
+  display: block;
+  overflow: hidden;
+}
+
+.chapter-heading .line-inner {
+  display: block;
+}
+
+.chapter-copy-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.chapter-copy {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  text-transform: uppercase;
+  color: var(--ink-dark);
+  max-width: 410px;
+  margin-bottom: 30px;
+}
+
+@media (max-width: 700px) {
+  .chapter-grid {
+    grid-template-columns: 1fr;
+    row-gap: 30px;
+  }
+
+  .chapter-heading {
+    font-size: 45px;
+    line-height: 45px;
+    letter-spacing: -2px;
+  }
+}
